@@ -15,4 +15,4 @@ Projects and client work by **[Karol Billík](https://github.com/SlohGPT)**, a 1
 
 App source code stays private, the apps themselves are public on the App Store. Happy to walk through any repo in a call.
 
-👉 Main profile & shipped iOS apps: **[github.com/SlohGPT](https://github.com/SlohGPT)** · 🌐 [karchi.xyz](https://www.karchi.xyz) · 📫 karol.jr@billik.sk
+👉 Main profile & shipped iOS apps: **[github.com/SlohGPT](https://github.com/SlohGPT)** · 🌐 [karchi.xyz](https://www.karchi.xyz) · 📫 karol.jr@billik.sk 
